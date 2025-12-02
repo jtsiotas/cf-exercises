@@ -1,5 +1,8 @@
 package gr.aueb.cf.cf9.exercises;
 
+/**
+ * check how branches work
+ */
 public class Strings1EncryptDecrypt {
 
     public static void main(String[] args) {
